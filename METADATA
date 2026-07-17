@@ -7,15 +7,15 @@ description: "MbedTLS is a C library that implements cryptographic primitives. I
 third_party {
   license_type: NOTICE
   last_upgrade_date {
-    year: 2025
-    month: 12
-    day: 16
+    year: 2026
+    month: 7
+    day: 17
   }
   homepage: "https://github.com/Mbed-TLS/mbedtls"
   identifier {
     type: "Git"
     value: "https://github.com/Mbed-TLS/mbedtls.git"
-    version: "e185d7fd85499c8ce5ca2a54f5cf8fe7dbe3f8df"
-    closest_version: "v3.6.5"
+    version: "0bebf8b8c7f07abe3571ded48a11aa907a1ffb20"
+    closest_version: "v3.6.6"
   }
 }
